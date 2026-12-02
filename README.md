@@ -288,6 +288,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Arpan268/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
 ## Two Pointers
 |  |
 | ------- |
@@ -563,6 +564,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0572-subtree-of-another-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
@@ -576,6 +578,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Arpan268/DSA-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## String Matching
 |  |
@@ -598,4 +601,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
