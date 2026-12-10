@@ -9,10 +9,10 @@ class Solution {
         int up = 0, down = 0, left = 0, right = 0;
 
         if(i > 0) {
-            down = dfs(grid, i - 1, j);
+            up = dfs(grid, i - 1, j);
         }
         if(i < grid.length - 1) {
-            up = dfs(grid, i + 1, j);
+            down = dfs(grid, i + 1, j);
         }
         if(j > 0) {
             left = dfs(grid, i, j - 1);
