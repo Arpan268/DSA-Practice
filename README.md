@@ -52,6 +52,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/Arpan268/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Arpan268/DSA-Practice/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/Arpan268/DSA-Practice/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/Arpan268/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Arpan268/DSA-Practice/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Arpan268/DSA-Practice/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Arpan268/DSA-Practice/tree/master/0739-daily-temperatures) |
@@ -291,6 +292,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Arpan268/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/Arpan268/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Arpan268/DSA-Practice/tree/master/0695-max-area-of-island) |
 ## Two Pointers
 |  |
 | ------- |
@@ -419,6 +421,7 @@
 | [0079-word-search](https://github.com/Arpan268/DSA-Practice/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/Arpan268/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/Arpan268/DSA-Practice/tree/master/0212-word-search-ii) |
+| [0695-max-area-of-island](https://github.com/Arpan268/DSA-Practice/tree/master/0695-max-area-of-island) |
 ## Design
 |  |
 | ------- |
@@ -570,6 +573,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0572-subtree-of-another-tree) |
+| [0695-max-area-of-island](https://github.com/Arpan268/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -584,6 +588,7 @@
 | [0226-invert-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Arpan268/DSA-Practice/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/Arpan268/DSA-Practice/tree/master/0695-max-area-of-island) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Arpan268/DSA-Practice/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## String Matching
 |  |
